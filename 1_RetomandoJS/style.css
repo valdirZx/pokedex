@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #ffffff;
+    padding: 40px;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+}
+
+/* Formulário */
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #000000af;
+    outline: left;
+    box-shadow: 0 1px 4px rgb(0, 0, 0);
+}
+
+input:focus {
+    border-color: #ffffff;
+}
+
+/* Restante do JS */
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0033ffa3;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0055ff;
+    color: rgba(0, 0, 0, 0.607);
+}
+
+/* Lista */
+.listcss {
+    display: flex;
+    justify-content: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+    width: 100%;
+}
+
+/* Item da lista */
+li {
+    background: #ece8e8;
+    width: 575px;
+    padding: 10px 12px;
+    margin: 0 auto 10px auto;
+    border-radius: 6px;
+
+    display: flex;
+    align-items: center;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Botões dentro do li */
+/* Botões dentro do li */
+li button {
+    padding: 6px 10px;
+    font-size: 12px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Botão excluir */
+li .delete-btn {
+    background-color: #ef4444;
+}
+
+li .delete-btn:hover {
+    background-color: #ff0000;
+}
+
+/* Botão checkmark */
+li .check-btn {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 2px solid #10b981;
+    background: transparent;
+    color: #10b981;
+    font-weight: 700;
+    margin-left: 8px;
+}
+
+li .check-btn.completed {
+    background: #10b981;
+    color: white;
+}
+
+/* Texto da tarefa */
+li .task-text {
+    margin-left: 12px;
+}
+
+li .task-text.completed {
+    text-decoration: line-through;
+    color: #6b7280;
+}
+
+/* posiciona o botão excluir à direita */
+li .delete-btn {
+    margin-left: auto;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #ffffff;
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.482);
+}   
